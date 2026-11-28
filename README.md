@@ -29,7 +29,7 @@ Quelles politiques économiques menées en France depuis 1981 ont fait monter la
 4. **Bilan social contrasté** : taux d'emploi record en 2025, pauvreté au plus haut depuis 1996.
 5. **Le ciblage compte** : environ 13 k€ par emploi pour les allègements de cotisations sur les bas salaires (1993-1996), contre environ 200 k€ pour le CICE. 10 mesures sur 34 n'ont jamais été évaluées.
 
-## Données (`data/`)
+## Données
 
 | Fichier | Grain | Source |
 |---|---|---|
