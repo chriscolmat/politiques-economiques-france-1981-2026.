@@ -15,8 +15,8 @@ Quelles politiques économiques menées en France depuis 1981 ont fait monter la
 | Étape | Contenu |
 |---|---|
 | **Ask** | Question métier, cinq questions d'analyse, limites annoncées (une coïncidence n'est pas une cause). |
-| **Prepare** | Données officielles : Insee (comptes nationaux base 2020, enquête Emploi, ERFS), Commission européenne (AMECO), évaluations de mesures (Cour des comptes, OFCE, IPP, France Stratégie). Grille ROCCC dans `data/sources.csv`. |
-| **Process** | Nettoyage dans Google Sheets et Tableau, documenté ligne par ligne dans `data/journal_nettoyage.csv`. |
+| **Prepare** | Données officielles : Insee (comptes nationaux base 2020, enquête Emploi, ERFS), Commission européenne (AMECO), évaluations de mesures (Cour des comptes, OFCE, IPP, France Stratégie). Grille ROCCC dans `sources.csv`. |
+| **Process** | Nettoyage dans Google Sheets et Tableau, documenté ligne par ligne dans `journal_nettoyage.csv`. |
 | **Analyze** | Variation de la dette en points de PIB, solde moyen par orientation hors années de crise, coût par emploi créé, niveau de preuve des mesures, comparaison avec six voisins européens. |
 | **Share** | Histoire Tableau en 7 points : lexique, dette, finances publiques, France et voisins, impact social, mesures, conclusions. |
 | **Act** | Grille de cinq questions pour évaluer chaque promesse électorale de 2027. |
