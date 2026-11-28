@@ -1,0 +1,145 @@
+pays_code,pays,annee,chomage_pct,croissance_pib_volume_pct
+FRA,France,1975,4.7,-0.9
+FRA,France,1976,5.2,4.3
+FRA,France,1977,5.8,3.6
+FRA,France,1978,6.1,3.9
+FRA,France,1979,6.9,3.7
+FRA,France,1980,7.4,1.7
+FRA,France,1981,8.6,1.2
+FRA,France,1982,9.4,2.4
+FRA,France,1983,8.8,1.3
+FRA,France,1984,8.4,1.6
+FRA,France,1985,8.7,1.6
+FRA,France,1986,8.9,2.4
+FRA,France,1987,8.9,2.6
+FRA,France,1988,8.5,4.8
+FRA,France,1989,8.1,4.4
+FRA,France,1990,7.9,2.8
+D_W,Allemagne de l'Ouest,1975,3.3,-0.9
+D_W,Allemagne de l'Ouest,1976,3.3,4.9
+D_W,Allemagne de l'Ouest,1977,3.2,3.3
+D_W,Allemagne de l'Ouest,1978,3.1,3
+D_W,Allemagne de l'Ouest,1979,2.7,4.2
+D_W,Allemagne de l'Ouest,1980,2.7,1.4
+D_W,Allemagne de l'Ouest,1981,3.9,0.5
+D_W,Allemagne de l'Ouest,1982,5.6,-0.4
+D_W,Allemagne de l'Ouest,1983,6.9,1.6
+D_W,Allemagne de l'Ouest,1984,7.1,2.8
+D_W,Allemagne de l'Ouest,1985,7.2,2.3
+D_W,Allemagne de l'Ouest,1986,6.6,2.3
+D_W,Allemagne de l'Ouest,1987,6.4,1.4
+D_W,Allemagne de l'Ouest,1988,6.3,3.7
+D_W,Allemagne de l'Ouest,1989,5.6,3.9
+D_W,Allemagne de l'Ouest,1990,4.8,5.3
+GBR,Royaume-Uni,1975,4.5,-1.5
+GBR,Royaume-Uni,1976,5.4,2.9
+GBR,Royaume-Uni,1977,5.6,2.5
+GBR,Royaume-Uni,1978,5.5,4.2
+GBR,Royaume-Uni,1979,5.4,3.7
+GBR,Royaume-Uni,1980,6.8,-2
+GBR,Royaume-Uni,1981,9.6,-0.8
+GBR,Royaume-Uni,1982,10.7,2
+GBR,Royaume-Uni,1983,11.5,4.2
+GBR,Royaume-Uni,1984,11.8,2.3
+GBR,Royaume-Uni,1985,11.4,4.1
+GBR,Royaume-Uni,1986,11.3,3.2
+GBR,Royaume-Uni,1987,10.4,5.4
+GBR,Royaume-Uni,1988,8.6,5.7
+GBR,Royaume-Uni,1989,7.2,2.6
+GBR,Royaume-Uni,1990,7.1,0.7
+ITA,Italie,1975,5.6,-2.4
+ITA,Italie,1976,6.3,6.6
+ITA,Italie,1977,6.8,2.2
+ITA,Italie,1978,6.8,2.9
+ITA,Italie,1979,7.3,5.6
+ITA,Italie,1980,7.2,3.1
+ITA,Italie,1981,7.5,0.6
+ITA,Italie,1982,8.1,0.2
+ITA,Italie,1983,7.6,0.9
+ITA,Italie,1984,8,3
+ITA,Italie,1985,8.3,2.6
+ITA,Italie,1986,9,2.7
+ITA,Italie,1987,9.7,3.1
+ITA,Italie,1988,9.8,4
+ITA,Italie,1989,9.8,3.3
+ITA,Italie,1990,9,2
+NLD,Pays-Bas,1975,6.8,0
+NLD,Pays-Bas,1976,7.1,4.5
+NLD,Pays-Bas,1977,6.9,2.5
+NLD,Pays-Bas,1978,6.9,2.7
+NLD,Pays-Bas,1979,7,2
+NLD,Pays-Bas,1980,7.9,1.3
+NLD,Pays-Bas,1981,10.9,-0.8
+NLD,Pays-Bas,1982,14.7,-1.2
+NLD,Pays-Bas,1983,11.9,2.1
+NLD,Pays-Bas,1984,11.4,3.1
+NLD,Pays-Bas,1985,10.3,2.6
+NLD,Pays-Bas,1986,9.3,2.8
+NLD,Pays-Bas,1987,9.2,1.9
+NLD,Pays-Bas,1988,9.1,3.4
+NLD,Pays-Bas,1989,8.2,4.4
+NLD,Pays-Bas,1990,7.5,4.2
+BEL,Belgique,1975,4.3,-1.3
+BEL,Belgique,1976,5.6,5.7
+BEL,Belgique,1977,6.4,0.6
+BEL,Belgique,1978,6.9,2.8
+BEL,Belgique,1979,7.1,2.3
+BEL,Belgique,1980,7.5,4.4
+BEL,Belgique,1981,9.7,-0.3
+BEL,Belgique,1982,11.5,0.6
+BEL,Belgique,1983,11.1,0.3
+BEL,Belgique,1984,10.9,2.5
+BEL,Belgique,1985,10.2,1.7
+BEL,Belgique,1986,10.1,1.8
+BEL,Belgique,1987,9.9,2.3
+BEL,Belgique,1988,8.9,4.7
+BEL,Belgique,1989,7.5,3.5
+BEL,Belgique,1990,6.7,3.1
+ESP,Espagne,1975,4.5,0.5
+ESP,Espagne,1976,4.9,3.3
+ESP,Espagne,1977,5.3,2.8
+ESP,Espagne,1978,7.1,1.5
+ESP,Espagne,1979,8.8,0
+ESP,Espagne,1980,11.7,1.3
+ESP,Espagne,1981,14.6,-0.1
+ESP,Espagne,1982,16.6,1.2
+ESP,Espagne,1983,14.7,1.8
+ESP,Espagne,1984,16.7,1.8
+ESP,Espagne,1985,17.8,2.3
+ESP,Espagne,1986,17.4,3.3
+ESP,Espagne,1987,19.7,5.5
+ESP,Espagne,1988,18.7,5.1
+ESP,Espagne,1989,16.5,4.8
+ESP,Espagne,1990,15.5,3.8
+USA,Etats-Unis,1975,8.5,-0.2
+USA,Etats-Unis,1976,7.7,5.4
+USA,Etats-Unis,1977,7.1,4.6
+USA,Etats-Unis,1978,6.1,5.5
+USA,Etats-Unis,1979,5.8,3.2
+USA,Etats-Unis,1980,7.1,-0.3
+USA,Etats-Unis,1981,7.6,2.5
+USA,Etats-Unis,1982,9.7,-1.8
+USA,Etats-Unis,1983,9.6,4.6
+USA,Etats-Unis,1984,7.5,7.2
+USA,Etats-Unis,1985,7.2,4.2
+USA,Etats-Unis,1986,7,3.5
+USA,Etats-Unis,1987,6.2,3.5
+USA,Etats-Unis,1988,5.5,4.2
+USA,Etats-Unis,1989,5.3,3.7
+USA,Etats-Unis,1990,5.6,1.9
+DU15,UE a 15 (moyenne),1975,4.3,-0.7
+DU15,UE a 15 (moyenne),1976,4.9,4.4
+DU15,UE a 15 (moyenne),1977,5.2,2.7
+DU15,UE a 15 (moyenne),1978,5.5,3.2
+DU15,UE a 15 (moyenne),1979,5.7,3.8
+DU15,UE a 15 (moyenne),1980,6.4,1.3
+DU15,UE a 15 (moyenne),1981,7.9,0.2
+DU15,UE a 15 (moyenne),1982,9.2,1
+DU15,UE a 15 (moyenne),1983,9.2,1.9
+DU15,UE a 15 (moyenne),1984,9.5,2.5
+DU15,UE a 15 (moyenne),1985,9.5,2.6
+DU15,UE a 15 (moyenne),1986,9.4,2.6
+DU15,UE a 15 (moyenne),1987,9.5,2.9
+DU15,UE a 15 (moyenne),1988,8.9,4.3
+DU15,UE a 15 (moyenne),1989,8.1,3.7
+DU15,UE a 15 (moyenne),1990,7.6,2.9

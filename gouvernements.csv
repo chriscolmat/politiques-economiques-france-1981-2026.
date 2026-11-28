@@ -1,0 +1,23 @@
+id_gouvernement,premier_ministre,president,date_debut,date_fin,orientation,posture_budgetaire,mesures_phares
+1,Mauroy,Mitterrand,1981-05-22,1984-07-17,Demande puis mixte,Expansionniste puis restrictive,"Relance 1981-82, nationalisations, retraite a 60 ans, tournant de 1983"
+2,Fabius,Mitterrand,1984-07-17,1986-03-20,Offre,Restrictive,"Desinflation competitive, modernisation industrielle"
+3,Chirac,Mitterrand,1986-03-20,1988-05-10,Offre,Neutre a restrictive,"Privatisations, suppression IGF, deregulation"
+4,Rocard,Mitterrand,1988-05-10,1991-05-15,Mixte,Neutre,"RMI, CSG, ISF"
+5,Cresson,Mitterrand,1991-05-15,1992-04-02,Mixte,Neutre,"Politique industrielle, franc fort"
+6,Beregovoy,Mitterrand,1992-04-02,1993-03-29,Mixte,Neutre,"Franc fort, Maastricht"
+7,Balladur,Mitterrand,1993-03-29,1995-05-17,Offre,Expansionniste puis neutre,"Allegements de charges, emprunt Balladur, privatisations"
+8,Juppe,Chirac,1995-05-17,1997-06-02,Offre,Restrictive,"Plan Juppe, hausse TVA, CRDS, criteres de Maastricht"
+9,Jospin,Chirac,1997-06-02,2002-05-06,Mixte,Restrictive puis neutre,"35 h, emplois-jeunes, privatisations, baisses d'impots 2000-01"
+10,Raffarin,Chirac,2002-05-06,2005-05-31,Offre,Expansionniste puis restrictive,"Baisse IR, reforme des retraites 2003"
+11,Villepin,Chirac,2005-05-31,2007-05-17,Offre,Neutre a restrictive,"CNE, plan emploi"
+12,Fillon,Sarkozy,2007-05-17,2012-05-15,Offre puis demande puis mixte,Expansionniste puis restrictive,"TEPA, plan de relance 2009, suppression taxe pro, plans de rigueur 2011"
+13,Ayrault,Hollande,2012-05-15,2014-03-31,Mixte puis offre,Restrictive,"Hausses d'impots, CICE"
+14,Valls,Hollande,2014-03-31,2016-12-06,Offre,Restrictive,"Pacte de responsabilite, 50 Md d'economies, lois Macron et El Khomri"
+15,Cazeneuve,Hollande,2016-12-06,2017-05-15,Offre,Neutre,Continuite
+16,Philippe,Macron,2017-05-15,2020-07-03,Offre,Restrictive puis expansionniste,"Flat tax, IFI, baisse IS, ordonnances travail, bascule CICE"
+17,Castex,Macron,2020-07-03,2022-05-16,Demande et offre,Expansionniste,"Quoi qu'il en coute, France Relance, baisse impots de production"
+18,Borne,Macron,2022-05-16,2024-01-09,Demande puis offre,Expansionniste puis neutre,"Boucliers energie, reforme retraites 2023"
+19,Attal,Macron,2024-01-09,2024-09-05,Offre,Neutre,Annulations de credits
+20,Barnier,Macron,2024-09-05,2024-12-13,Offre,Restrictive,Budget 2025 de redressement (censure)
+21,Bayrou,Macron,2024-12-13,2025-09-09,Offre,Restrictive,Plan d'economies 2026
+22,Lecornu,Macron,2025-09-09,,Offre,Restrictive,"Budget 2026, surtaxe IS, baisse promise de la surtaxe"
